@@ -1,11 +1,28 @@
-# md2pdf
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/header-dark.png">
+    <img alt="md2pdf" src="assets/brand/header-light.png" width="397" height="120">
+  </picture>
+</p>
 
-[![CI](https://github.com/0xtlt/md2pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/0xtlt/md2pdf/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+<h3 align="center">Fast, standalone Markdown-to-PDF converter in Rust.</h3>
 
-A fast Markdown-to-PDF converter written in Rust. Pagination, images, tables,
-links, Mermaid diagrams, and syntax highlighting — no Python, browser, or
-LaTeX required.
+<p align="center">Pagination, tables, Mermaid diagrams, slides, and syntax highlighting. No Python, browser, or LaTeX.</p>
+
+<p align="center">
+  <a href="https://github.com/0xtlt/md2pdf/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/0xtlt/md2pdf?style=flat&label=release&labelColor=0d1117&color=2563eb"></a>&nbsp;
+  <a href="https://github.com/0xtlt/md2pdf/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/0xtlt/md2pdf/ci.yml?branch=main&style=flat&label=ci&labelColor=0d1117"></a>&nbsp;
+  <a href="#homebrew"><img alt="Homebrew: 0xtlt/tap/md2pdf" src="https://img.shields.io/badge/homebrew-0xtlt%2Ftap%2Fmd2pdf-1f2430?style=flat&labelColor=0d1117"></a>&nbsp;
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1f2430?style=flat&labelColor=0d1117"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#usage">Usage</a> &nbsp;·&nbsp;
+  <a href="#mermaid-diagrams">Mermaid</a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="#docs">Docs</a>
+</p>
 
 ![Generated PDF preview](docs/assets/preview-v2.png)
 
